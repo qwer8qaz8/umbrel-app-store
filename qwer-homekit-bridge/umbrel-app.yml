@@ -1,5 +1,5 @@
 manifestVersion: 1
-id: homekit-bridge
+id: qwer-homekit-bridge
 category: automation
 name: HomeKit Auto-Bridge
 version: "1.0.0"
