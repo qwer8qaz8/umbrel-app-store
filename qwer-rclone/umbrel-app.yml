@@ -2,7 +2,7 @@ manifestVersion: 1
 id: qwer-rclone
 category: files
 name: Rclone Cloud Drive
-version: "1.0.2"
+version: "1.0.3"
 icon: https://raw.githubusercontent.com/qwer8qaz8/umbrel-rclone/main/qwer-rclone/icon.svg
 tagline: Official Rclone Web GUI to mount & back up Google Drive, OneDrive, and S3
 description: >-
