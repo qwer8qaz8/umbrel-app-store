@@ -13,8 +13,8 @@ services:
     devices:
       - /dev/fuse:/dev/fuse
     command: >-
-      rcd --rc-web-gui --rc-web-gui-no-open-browser
-      --rc-addr=:5572 --rc-user=admin --rc-pass=umbrel
+      gui --addr :5572 --api-addr :5573
+      --user admin --pass umbrel --no-open-browser
     volumes:
       - ${APP_DATA_DIR}/data/config:/config/rclone
       - ${UMBREL_ROOT}/home:/data/umbrel-home
