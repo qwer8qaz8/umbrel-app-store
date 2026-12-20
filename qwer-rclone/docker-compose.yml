@@ -1,0 +1,21 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: qwer-rclone_web_1
+      APP_PORT: 5572
+
+  web:
+    image: rclone/rclone:latest
+    restart: on-failure
+    privileged: true
+    devices:
+      - /dev/fuse:/dev/fuse
+    command: >-
+      rcd --rc-web-gui --rc-web-gui-no-open-browser
+      --rc-addr=:5572 --rc-user=admin --rc-pass=umbrel
+    volumes:
+      - ${APP_DATA_DIR}/data/config:/config/rclone
+      - ${UMBREL_ROOT}/home:/data/umbrel-home
+      - ${UMBREL_ROOT}/home/Cloud:/mnt/cloud:rshared

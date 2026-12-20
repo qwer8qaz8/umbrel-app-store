@@ -1,0 +1,26 @@
+manifestVersion: 1
+id: qwer-rclone
+category: files
+name: Rclone Cloud Drive
+version: "1.0.0"
+icon: https://raw.githubusercontent.com/qwer8qaz8/umbrel-rclone/main/qwer-rclone/icon.svg
+tagline: Official Rclone Web GUI to mount & back up Google Drive, OneDrive, and S3
+description: >-
+  Runs the official Rclone container with its built-in Web GUI so you can
+  connect Google Drive, OneDrive, Dropbox, S3, or Backblaze B2, mount cloud
+  folders into your Umbrel Home directory, and schedule automated backups.
+releaseNotes: >-
+  v1.0.0: Initial release using the official rclone/rclone:latest image with
+  Web GUI on port 5572, FUSE mount support, and Umbrel Home directory access.
+developer: Rclone / Packaged by Liam Rusert
+website: https://rclone.org
+dependencies: []
+repo: https://github.com/qwer8qaz8/umbrel-rclone
+support: https://github.com/qwer8qaz8/umbrel-rclone/issues
+port: 5572
+gallery: []
+path: ""
+defaultUsername: "admin"
+defaultPassword: "umbrel"
+submitter: Liam Rusert
+submission: https://github.com/qwer8qaz8/umbrel-rclone
